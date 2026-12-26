@@ -33,4 +33,4 @@ rodrigo-portfolio/
 - **Añadir un enlace de descarga de tu PDF:** guarda tu archivo en `assets/Rodrigo_Roldan_CV.pdf` y descomenta la línea `<a class="btn btn-secondary" href="assets/Rodrigo_Roldan_CV.pdf" download>...</a>` en la cabecera de `index.html`.
 - **Añadir foto de perfil (opcional):** guarda tu imagen en `assets/foto.jpg` y descomenta el bloque `<figure class="hero-photo ...">` en `index.html`.
 - **Generar un CV en PDF apto para ATS:** abre tu web en el navegador, pulsa **Imprimir / Guardar PDF** y elige *Guardar como PDF* (desactivando «Encabezados y pies de página» en el cuadro de impresión). El CSS oculta los botones/menús y convierte el diseño a una sola columna legible por filtros ATS.
-- **Privacidad del teléfono:** si prefieres no dejar tu número visible públicamente en Internet, borra o comenta la línea `<a href="tel:+34601493244">...</a>` en `index.html`.
+- **Privacidad:** el número de teléfono no está incluido en la web pública por seguridad y el correo de contacto apunta a `rodrigo.roldan@alumnos.upm.es`.
