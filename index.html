@@ -3,30 +3,40 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Rodrigo Roldán Bordas — Ingeniería del Software | Portfolio & CV</title>
+  <meta name="theme-color" content="#040711">
+  <title>Rodrigo Roldán Bordas — Ingeniería del Software | Portfolio &amp; CV</title>
   <meta name="description" content="Portfolio y currículum de Rodrigo Roldán Bordas, estudiante de Grado en Ingeniería del Software (UPM) con estancia Erasmus+ en Warsaw University of Technology. En búsqueda activa de prácticas curriculares.">
   <meta name="author" content="Rodrigo Roldán Bordas">
   <meta name="robots" content="index, follow">
 
   <!-- Open Graph (para que el enlace se vea bien en LinkedIn, WhatsApp, etc.) -->
-  <meta property="og:title" content="Rodrigo Roldán Bordas — Portfolio & CV">
+  <meta property="og:title" content="Rodrigo Roldán Bordas — Portfolio &amp; CV">
   <meta property="og:description" content="Estudiante de Ingeniería del Software (UPM) · Erasmus+ Varsovia 2026–2027 · En búsqueda de prácticas curriculares.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_ES">
 
-  <!-- Tipografías opcionales (con respaldo del sistema si no hay conexión) -->
+  <!-- Tipografías (con respaldo del sistema si no hay conexión) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <!-- Fondo ambiental con degradados líquidos (oculto al imprimir) -->
+  <div class="ambient-bg no-print" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+    <span class="orb orb-4"></span>
+    <div class="ambient-grid"></div>
+  </div>
+
   <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
 
-  <!-- ==================== NAVEGACIÓN SUPERIOR ==================== -->
-  <nav class="navbar no-print" aria-label="Navegación principal">
-    <div class="container nav-inner">
+  <!-- ==================== NAVEGACIÓN FLOTANTE LIQUID GLASS ==================== -->
+  <div class="nav-wrapper no-print">
+    <nav class="navbar glass" aria-label="Navegación principal">
       <a class="brand" href="#inicio" aria-label="Volver arriba">
         <span class="brand-monogram" aria-hidden="true">RR</span>
         <span class="brand-name">Rodrigo Roldán</span>
@@ -39,43 +49,92 @@
         <li><a href="#experiencia">Experiencia</a></li>
         <li><a href="#idiomas">Idiomas</a></li>
       </ul>
-    </div>
-  </nav>
+    </nav>
+  </div>
 
-  <!-- ==================== CABECERA / PRESENTACIÓN ==================== -->
+  <!-- ==================== CABECERA / HERO ==================== -->
   <header id="inicio" class="hero">
-    <div class="container hero-inner">
-      <div class="hero-copy">
-        <p class="availability-badge no-print">
-          <span class="status-dot" aria-hidden="true"></span>
-          Disponible para prácticas curriculares
-        </p>
+    <div class="container">
+      <div class="hero-card glass">
+        <div class="hero-layout">
+          <div class="hero-copy">
+            <p class="availability-badge no-print">
+              <span class="status-dot" aria-hidden="true"></span>
+              Disponible para prácticas curriculares
+            </p>
 
-        <h1>Rodrigo Roldán Bordas</h1>
-        <p class="hero-role">Estudiante de Grado en Ingeniería del Software &middot; UPM</p>
+            <h1>Rodrigo Roldán Bordas</h1>
+            <p class="hero-role">Estudiante de Grado en Ingeniería del Software &middot; UPM</p>
 
-        <ul class="contact-list" aria-label="Datos de contacto">
-          <li>Madrid, España</li>
-          <!-- PRIVACIDAD: Si no quieres mostrar tu teléfono públicamente en GitHub Pages, borra o comenta la siguiente línea -->
-          <li><a href="mailto:roldanbordasrodrigo@gmail.com">rodrigo.roldan@alumnos.upm.es</a></li>
-          <li><a href="https://www.linkedin.com/in/rodrigo-rold%C3%A1n-bordas-9196a026b" target="_blank" rel="noopener noreferrer">linkedin.com/in/rodrigo-roldán-bordas-9196a026b</a></li>
-          <li><a href="https://github.com/rodri-roldan" target="_blank" rel="noopener noreferrer">github.com/rodri-roldan</a></li>
-        </ul>
+            <ul class="contact-list" aria-label="Datos de contacto">
+              <li>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 1 1 14 0c0 5.4-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                <span>Madrid, España</span>
+              </li>
+              <!-- PRIVACIDAD: Si no quieres mostrar tu teléfono públicamente en GitHub Pages, borra o comenta el siguiente <li> -->
+              <li>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.63a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.45-1.2a2 2 0 0 1 2.11-.45c.85.3 1.73.51 2.63.63A2 2 0 0 1 22 16.92Z"/></svg>
+                <a href="tel:+34601493244">+34 601 49 32 44</a>
+              </li>
+              <li>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                <a href="mailto:roldanbordasrodrigo@gmail.com">roldanbordasrodrigo@gmail.com</a>
+              </li>
+              <li>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6ZM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+                <a href="https://www.linkedin.com/in/rodrigo-rold%C3%A1n-bordas-9196a026b" target="_blank" rel="noopener noreferrer">linkedin.com/in/rodrigo-roldán-bordas-9196a026b</a>
+              </li>
+              <li>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+                <a href="https://github.com/rodri-roldan" target="_blank" rel="noopener noreferrer">github.com/rodri-roldan</a>
+              </li>
+            </ul>
 
-        <div class="hero-actions no-print">
-          <a class="btn btn-primary" href="mailto:roldanbordasrodrigo@gmail.com?subject=Oportunidad%20de%20pr%C3%A1cticas%20-%20Ingenier%C3%ADa%20del%20Software">Contactar</a>
-          <button type="button" class="btn btn-secondary" onclick="window.print()">Imprimir / Guardar PDF</button>
-          <!-- Cuando subas tu PDF a la carpeta assets/, descomenta esta línea:
-          <a class="btn btn-secondary" href="assets/Rodrigo_Roldan_CV.pdf" download>Descargar CV (PDF)</a>
+            <div class="hero-actions no-print">
+              <a class="btn btn-primary" href="mailto:roldanbordasrodrigo@gmail.com?subject=Oportunidad%20de%20pr%C3%A1cticas%20-%20Ingenier%C3%ADa%20del%20Software">
+                Contactar
+              </a>
+              <button type="button" class="btn btn-glass" onclick="window.print()">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+                Imprimir / Guardar PDF
+              </button>
+              <!-- Cuando subas tu PDF a la carpeta assets/, descomenta esta línea:
+              <a class="btn btn-glass" href="assets/Rodrigo_Roldan_CV.pdf" download>Descargar CV (PDF)</a>
+              -->
+            </div>
+          </div>
+
+          <!-- Resumen visual rápido (solo en pantalla; oculto al imprimir) -->
+          <aside class="hero-highlights no-print" aria-label="Resumen rápido">
+            <div class="highlight-tile">
+              <span class="highlight-label">Universidad</span>
+              <strong class="highlight-value">UPM</strong>
+              <span class="highlight-sub">Ing. del Software</span>
+            </div>
+            <div class="highlight-tile">
+              <span class="highlight-label">Erasmus+</span>
+              <strong class="highlight-value">Varsovia</strong>
+              <span class="highlight-sub">2026 &ndash; 2027</span>
+            </div>
+            <div class="highlight-tile">
+              <span class="highlight-label">Idiomas</span>
+              <strong class="highlight-value">Inglés C1</strong>
+              <span class="highlight-sub">U.S. High School</span>
+            </div>
+            <div class="highlight-tile">
+              <span class="highlight-label">Objetivo</span>
+              <strong class="highlight-value">Prácticas</strong>
+              <span class="highlight-sub">Curriculares</span>
+            </div>
+          </aside>
+
+          <!-- OPCIONAL: Si quieres añadir tu foto, guárdala en assets/foto.jpg y descomenta:
+          <figure class="hero-photo no-print">
+            <img src="assets/foto.jpg" alt="Foto de perfil de Rodrigo Roldán Bordas" width="160" height="160">
+          </figure>
           -->
         </div>
       </div>
-
-      <!-- OPCIONAL: Cuando quieras añadir una foto de perfil, guárdala en assets/foto.jpg y descomenta:
-      <figure class="hero-photo no-print">
-        <img src="assets/foto.jpg" alt="Foto de perfil de Rodrigo Roldán Bordas" width="160" height="160">
-      </figure>
-      -->
     </div>
   </header>
 
@@ -84,18 +143,26 @@
 
     <!-- PERFIL PROFESIONAL -->
     <section id="sobre-mi" class="section" aria-labelledby="titulo-perfil">
-      <h2 id="titulo-perfil" class="section-title">Perfil Profesional</h2>
-      <p class="lead">
-        Estudiante de Grado en Ingeniería del Software en la Universidad Politécnica de Madrid con sólida base en desarrollo de software, estructuras de datos, arquitectura MVC, bases de datos y metodologías ágiles. Estancia académica internacional Erasmus+ en Warsaw University of Technology y nivel avanzado de inglés (C1), avalado por el Bachillerato Dual Americano (U.S. High School Diploma). Perfil proactivo, analítico y orientado al trabajo en equipo bajo entornos exigentes. <strong>En búsqueda activa de prácticas curriculares</strong> para aportar iniciativa y seguir creciendo técnicamente en desarrollo y tecnología.
-      </p>
+      <div class="section-heading">
+        <span class="section-index no-print" aria-hidden="true">01</span>
+        <h2 id="titulo-perfil" class="section-title">Perfil Profesional</h2>
+      </div>
+      <div class="card glass lead-card">
+        <p class="lead">
+          Estudiante de Grado en Ingeniería del Software en la Universidad Politécnica de Madrid con sólida base en desarrollo de software, estructuras de datos, arquitectura MVC, bases de datos y metodologías ágiles. Estancia académica internacional Erasmus+ en Warsaw University of Technology y nivel avanzado de inglés (C1), avalado por el Bachillerato Dual Americano (U.S. High School Diploma). Perfil proactivo, analítico y orientado al trabajo en equipo bajo entornos exigentes. <strong>En búsqueda activa de prácticas curriculares</strong> para aportar iniciativa y seguir creciendo técnicamente en desarrollo y tecnología.
+        </p>
+      </div>
     </section>
 
     <!-- FORMACIÓN ACADÉMICA -->
     <section id="formacion" class="section" aria-labelledby="titulo-formacion">
-      <h2 id="titulo-formacion" class="section-title">Formación Académica</h2>
+      <div class="section-heading">
+        <span class="section-index no-print" aria-hidden="true">02</span>
+        <h2 id="titulo-formacion" class="section-title">Formación Académica</h2>
+      </div>
       <div class="timeline">
 
-        <article class="timeline-item card">
+        <article class="timeline-item card glass">
           <div class="item-header">
             <div>
               <h3>Estancia Internacional Erasmus+</h3>
@@ -106,7 +173,7 @@
           <p class="item-desc">Formación especializada en materias avanzadas de <em>Computer Science</em> y <em>Data Science</em> impartidas íntegramente en inglés.</p>
         </article>
 
-        <article class="timeline-item card">
+        <article class="timeline-item card glass">
           <div class="item-header">
             <div>
               <h3>Grado en Ingeniería del Software</h3>
@@ -114,10 +181,10 @@
             </div>
             <span class="item-date">2023 &ndash; Actualidad</span>
           </div>
-          <!-- SUGERENCIA: Puedes añadir aquí asignaturas relevantes, nota media (si destaca) o fecha estimada de graduación -->
+          <!-- SUGERENCIA: Puedes añadir aquí asignaturas relevantes, nota media o fecha estimada de graduación -->
         </article>
 
-        <article class="timeline-item card">
+        <article class="timeline-item card glass">
           <div class="item-header">
             <div>
               <h3>Bachillerato en Ciencias y Tecnología</h3>
@@ -127,7 +194,7 @@
           </div>
         </article>
 
-        <article class="timeline-item card">
+        <article class="timeline-item card glass">
           <div class="item-header">
             <div>
               <h3>Bachillerato Dual Americano (U.S. High School Diploma)</h3>
@@ -143,10 +210,13 @@
 
     <!-- COMPETENCIAS TÉCNICAS -->
     <section id="competencias" class="section" aria-labelledby="titulo-competencias">
-      <h2 id="titulo-competencias" class="section-title">Competencias Técnicas</h2>
+      <div class="section-heading">
+        <span class="section-index no-print" aria-hidden="true">03</span>
+        <h2 id="titulo-competencias" class="section-title">Competencias Técnicas</h2>
+      </div>
       <div class="skills-grid">
 
-        <article class="skill-card card">
+        <article class="skill-card card glass accent-blue">
           <h3>Lenguajes de programación</h3>
           <ul class="tag-list">
             <li>Java</li>
@@ -158,7 +228,7 @@
           </ul>
         </article>
 
-        <article class="skill-card card">
+        <article class="skill-card card glass accent-cyan">
           <h3>Bases de datos y datos</h3>
           <ul class="tag-list">
             <li>MySQL</li>
@@ -170,7 +240,7 @@
           </ul>
         </article>
 
-        <article class="skill-card card">
+        <article class="skill-card card glass accent-violet">
           <h3>Herramientas y entornos</h3>
           <ul class="tag-list">
             <li>Git</li>
@@ -185,7 +255,7 @@
           </ul>
         </article>
 
-        <article class="skill-card card">
+        <article class="skill-card card glass accent-indigo">
           <h3>Metodologías y conceptos</h3>
           <ul class="tag-list">
             <li>POO</li>
@@ -205,12 +275,16 @@
 
     <!-- PROYECTOS TÉCNICOS DESTACADOS -->
     <section id="proyectos" class="section" aria-labelledby="titulo-proyectos">
-      <h2 id="titulo-proyectos" class="section-title">Proyectos Técnicos Destacados</h2>
+      <div class="section-heading">
+        <span class="section-index no-print" aria-hidden="true">04</span>
+        <h2 id="titulo-proyectos" class="section-title">Proyectos Técnicos Destacados</h2>
+      </div>
       <div class="projects-grid">
 
-        <article class="project-card card">
+        <article class="project-card card glass">
           <div class="project-top">
             <div>
+              <span class="project-kicker no-print">PROYECTO &middot; 01</span>
               <h3>Battleship</h3>
               <p class="item-org">Práctica colaborativa de desarrollo de software</p>
             </div>
@@ -231,9 +305,10 @@
           </ul>
         </article>
 
-        <article class="project-card card">
+        <article class="project-card card glass">
           <div class="project-top">
             <div>
+              <span class="project-kicker no-print">PROYECTO &middot; 02</span>
               <h3>Ant Colony Optimization (ACO)</h3>
               <p class="item-org">Proyecto de algoritmos y optimización</p>
             </div>
@@ -254,9 +329,10 @@
         </article>
 
         <!-- PARA AÑADIR UN NUEVO PROYECTO: copia el bloque de abajo, descoméntalo y rellena tus datos
-        <article class="project-card card">
+        <article class="project-card card glass">
           <div class="project-top">
             <div>
+              <span class="project-kicker no-print">PROYECTO &middot; 03</span>
               <h3>Nombre del proyecto</h3>
               <p class="item-org">Proyecto personal / Asignatura &middot; Año</p>
             </div>
@@ -279,10 +355,13 @@
 
     <!-- EXPERIENCIA LABORAL Y EXTRACURRICULAR -->
     <section id="experiencia" class="section" aria-labelledby="titulo-experiencia">
-      <h2 id="titulo-experiencia" class="section-title">Experiencia Laboral y Actividades</h2>
+      <div class="section-heading">
+        <span class="section-index no-print" aria-hidden="true">05</span>
+        <h2 id="titulo-experiencia" class="section-title">Experiencia Laboral y Actividades</h2>
+      </div>
       <div class="timeline">
 
-        <article class="timeline-item card">
+        <article class="timeline-item card glass">
           <div class="item-header">
             <div>
               <h3>Personal de Atención y Protocolo en Palcos VIP</h3>
@@ -296,7 +375,7 @@
           </ul>
         </article>
 
-        <article class="timeline-item card">
+        <article class="timeline-item card glass">
           <div class="item-header">
             <div>
               <h3>Entrenador Auxiliar y Delegado de Campo (Juvenil A)</h3>
@@ -316,8 +395,11 @@
     <!-- IDIOMAS Y OTROS DATOS DE INTERÉS -->
     <div class="two-col-sections">
       <section id="idiomas" class="section" aria-labelledby="titulo-idiomas">
-        <h2 id="titulo-idiomas" class="section-title">Idiomas</h2>
-        <div class="card compact-card">
+        <div class="section-heading">
+          <span class="section-index no-print" aria-hidden="true">06</span>
+          <h2 id="titulo-idiomas" class="section-title">Idiomas</h2>
+        </div>
+        <div class="card glass compact-card">
           <ul class="info-list">
             <li>
               <strong>Español</strong> &mdash; Nativo
@@ -330,8 +412,11 @@
       </section>
 
       <section id="otros-datos" class="section" aria-labelledby="titulo-otros">
-        <h2 id="titulo-otros" class="section-title">Otros Datos de Interés</h2>
-        <div class="card compact-card">
+        <div class="section-heading">
+          <span class="section-index no-print" aria-hidden="true">07</span>
+          <h2 id="titulo-otros" class="section-title">Otros Datos de Interés</h2>
+        </div>
+        <div class="card glass compact-card">
           <ul class="info-list">
             <li><strong>Permiso de conducir:</strong> Tipo B.</li>
             <li><strong>Certificación complementaria:</strong> Titulación Oficial de Socorrista y Primeros Auxilios (Comunidad de Madrid).</li>
@@ -344,9 +429,11 @@
 
   <!-- ==================== PIE DE PÁGINA ==================== -->
   <footer class="footer no-print">
-    <div class="container footer-inner">
-      <p>&copy; 2026 Rodrigo Roldán Bordas &middot; Madrid, España</p>
-      <p>Alojado en <a href="https://github.com/rodri-roldan" target="_blank" rel="noopener noreferrer">GitHub Pages</a></p>
+    <div class="container">
+      <div class="footer-inner glass">
+        <p>&copy; 2026 Rodrigo Roldán Bordas &middot; Madrid, España</p>
+        <p>Alojado en <a href="https://github.com/rodri-roldan" target="_blank" rel="noopener noreferrer">GitHub Pages</a></p>
+      </div>
     </div>
   </footer>
 </body>
