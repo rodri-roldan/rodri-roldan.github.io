@@ -1,0 +1,5 @@
+Carpeta opcional para archivos multimedia:
+- Guarda aquí tu CV en PDF como: Rodrigo_Roldan_CV.pdf
+- Guarda aquí tu foto (opcional) como: foto.jpg
+
+Después descomenta las líneas correspondientes en index.html.
